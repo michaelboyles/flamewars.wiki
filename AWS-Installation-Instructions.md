@@ -15,4 +15,6 @@ Installation should only take a few minutes.
  10. Check the checkbox confirming "*I acknowledge that AWS CloudFormation might create IAM resources with custom names*". The template sets
  up some permissions to allow the lambda functions to connect to the DynamoDB database and this is just confirming that you're okay with that.
  11. Click 'Create stack' and wait for the resources to be created.
- 12. On the 'Outputs' tab, copy the URL which is generated; you'll need it when setting up the client. You're done!
+ 12. On the 'Outputs' tab, copy the URL which is generated; you'll need it when setting up the client.
+
+Finished? Move on to [the client setup](https://github.com/michaelboyles/flamewars/wiki/Client-Setup).
